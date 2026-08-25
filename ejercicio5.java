@@ -16,7 +16,7 @@ public class ejercicio5 {
 
     // Metodo rpincipal
     public static void main(String[] args) {
-        // Usando la versión con dos notas
+        // Usando la version con dos notas
         double promedioDosNotas = calcularPromedio(4.5, 3.8);
         System.out.println("Promedio de dos notas: " + promedioDosNotas);
 
